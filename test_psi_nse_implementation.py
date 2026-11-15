@@ -23,7 +23,7 @@ def test_files_exist():
     
     base_dir = Path(__file__).parent
     required_files = [
-        'QCAL/FrequencyValidation/F0Derivation.lean',
+        'qcal/FrequencyValidation/F0Derivation.lean',
         'PNP/InformationComplexity/SILB.lean',
         'PsiNSE_Production_NoSorry.lean',
         'PsiNSE_Production_NoSorry_Stub.lean',
@@ -91,7 +91,7 @@ def test_lean_syntax():
     
     base_dir = Path(__file__).parent
     lean_files = [
-        'QCAL/FrequencyValidation/F0Derivation.lean',
+        'qcal/FrequencyValidation/F0Derivation.lean',
         'PNP/InformationComplexity/SILB.lean',
         'PsiNSE_Production_NoSorry.lean',
         'PsiNSE_Production_NoSorry_Stub.lean',

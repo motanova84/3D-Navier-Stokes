@@ -44,7 +44,7 @@ def validate_psi_nse_implementation():
     
     # Files to check
     files_to_check = [
-        'QCAL/FrequencyValidation/F0Derivation.lean',
+        'qcal/FrequencyValidation/F0Derivation.lean',
         'PNP/InformationComplexity/SILB.lean',
         'PsiNSE_Production_NoSorry.lean',
         'PsiNSE_Production_NoSorry_Stub.lean',
